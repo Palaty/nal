@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nal",
+  "version": "${version}",
+  "name": "NAL – No Audio Latency",
+  "description": "Reduces Minecraft's audio buffer for lower latency. Use /nal to configure.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.nal.NalMod"
+    ]
+  },
+  "mixins": [
+    "nal.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
