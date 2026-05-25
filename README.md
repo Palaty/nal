@@ -24,8 +24,7 @@ After changing the buffer size, press **F3+T** to reload resources and apply imm
 | 2048 | ~12ms | ~48ms | Safe |
 | 4096 | ~23ms | ~59ms | Minecraft default (no effect) |
 
-Total latency includes the fixed Windows Audio Stack overhead (~36ms),
-which cannot be reduced by a mod.
+Total latency includes the fixed Windows Audio Stack overhead (~36ms).
 
 ## Installation
 
